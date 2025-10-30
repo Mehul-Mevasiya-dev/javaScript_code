@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>JS Project - Login</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Poppins"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="form-box">
+        <h1>Sign Up</h1>
+        <div class="underline"></div>
+
+        <form id="loginForm">
+          <div class="input-group">
+            <div class="input-field">
+              <i class="fa-solid fa-user"></i>
+              <input
+                type="text"
+                id="username"
+                placeholder="emilys"
+                required
+              />
+            </div>
+
+            <div class="input-field">
+              <i class="fa-solid fa-key"></i>
+              <input
+                type="password"
+                id="password"
+                placeholder="emilyspass"
+                required
+              />
+            </div>
+
+            <p>Password suggestions <a href="#">click here!</a></p>
+          </div>
+
+          <div class="btn-field">
+            <button type="submit" class="submit-btn">Login</button>
+          </div>
+        </form>
+
+        <div id="message"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
