@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>title</title>
+</meta>
+</head>
+<body>
+    <div class="container">
+        <!-- header -->
+        <a href="./home.html">
+            <link rel="stylesheet" type="text/css" href="formDtata.css">
+        </a>
+
+        <!-- form -->
+        <form id="userform">
+            <h2>user Registration</h2>
+
+            <label for="firstname">First name:</label>
+            <input type="text" id="firstName" name="firstname" placeholder="enter name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="enter email">
+
+            <label for="password">password:</label>
+            <input type="password" id="password" name="password" placeholder="enter password">
+
+            <label for="number">number:</label>
+            <input type="number" id="number" name="number" placeholder="enter number">
+
+            <label for="date">date:</label>
+            <input type="date" id="date" name="date">
+
+            <label for="time">time:</label>
+            <input type="time" id="time" name="time">
+
+            <label for="file">file:</label>
+            <input type="file" id="file" name="file">
+
+
+            <label for="telephone">telephone:</label>
+            <input type="tel" id="telephone" name="telephone"> 
+
+         <label for="city">city:</label>
+            <select id="city">
+                <option value="">select city</option>
+                <option value="rajkot">Rajkot</option>
+                <option value="ahmedabad">Ahmedabad</option>
+                <option value="morbi">Morbi</option>
+            </select>
+
+            <textarea placeholder="type your message" id="messege"></textarea>
+
+            <div class="form-group">
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+
+            </div>
+
+            <div class="form-group">
+                <label for="checkbox">Check box:</label>
+                <input type="checkbox" id="checkBox" name="checkbox">
+            </div>
+                
+
+            <button type="submit" onclick="addrow()">Submit</button>
+      
+
+    <script src="FD.JS"></script>
+</form>
+
+
+<table border="1" id="show">
+    <thead>
+        <tr> 
+          <th>first name</th>
+          <th>email </th>
+          <th>password </th>
+          <th>number </th>
+          <th>date </th>
+          <th>time </th>
+          <th>file </th>
+          <th>telephone </th>
+          <th>city </th>
+          <th>messege </th>
+          <th>gender </th>
+          <th>check box </th>
+        </tr>
+    </thead>     
+</table>
+<script>
+     var list1 = [],
+      list2 = [],
+      list3 = [],
+      list4 = [],
+      list5 = [],
+      list6 = [],
+      list7 = [],
+      list8 = [],
+      list9 = [],
+      list10 = [],
+      list11 = [],
+      list12 = [];
+    
+ var n = -1;
+ var x = 0;
+
+
+
+ function addrow() {
+
+      var table = document.getElementById('show');
+      var newrow = table.insertRow(n);
+
+      list1[x] = document.getElementById("firstName").value;
+      list2[x] = document.getElementById("email").value;
+      list3[x] = document.getElementById("password").value;
+      list4[x] = document.getElementById("number").value;
+      list5[x] = document.getElementById("date").value;
+      list6[x] = document.getElementById("time").value;
+      list7[x] = document.getElementById("file").value;
+      list8[x] = document.getElementById("telephone").value;
+      list9[x] = document.getElementById("city").value;
+      list10[x] = document.getElementById("messege").value;
+      var gender = document.querySelector('input[name="gender"]:checked');
+}
+list11[x] = gender ? gender.value : "Not Selected";
+
+      list12[x] = document.getElementById("checkBox").value;
+   
+
+    var cells = [
+      list1[x], list2[x], list3[x], list4[x], list5[x],
+      list6[x], list7[x], list8[x], list9[x], list10[x],
+      list11[x], list12[x]
+    ];
+
+    for (var i = 0; i < cells.length; i++) {
+      var cell = newrow.insertCell(i);
+      cell.innerHTML = cells[i];
+    }
+
+     // n++;
+     x++;
+
+
+
+
+  } 
+
+</script>
+</div>
+
+ </body>
+</html>
